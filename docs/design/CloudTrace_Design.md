@@ -7,7 +7,7 @@ Final project definition (design) · B.Sc. Computer Science, Cyber specializatio
 | | |
 | --- | --- |
 | **Team** | Guy Khabie · Lital Yosef · Ori Peretz · Anat Bartfeld · Tomer Shnitzer |
-| **Supervisor** | Dr. Menachem Leibovitz |
+| **Supervisor** | Dr. Menahem Leibovitz |
 | **Repository** | https://github.com/Lital-Yos/cloudtrace |
 
 ## Table of Contents

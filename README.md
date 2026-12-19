@@ -20,7 +20,7 @@ B.Sc. Computer Science final project, Cyber specialization.
 | D – Backend & AI | Anat Bartfeld |
 | E – Frontend & infrastructure | Lital Yosef |
 
-**Supervisor:** Dr. Menachem Leibovitz
+**Supervisor:** Dr. Menahem Leibovitz
 
 ## Documents
 
