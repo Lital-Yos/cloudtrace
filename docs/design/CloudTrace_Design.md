@@ -284,7 +284,7 @@ The plan uses two-week sprints aligned with the course schedule. Every sprint pr
 | --- | --- | --- |
 | **M0 – Design** | Dec 2026 | Approved design document and presentation; Jira and GitHub set up |
 | **M1 – Work plan & POC definition** | Jan 21, 2027 | Detailed sprint plan in Jira; agreed POC scope and acceptance criteria |
-| **M2 – Working POC** | Apr 2, 2027 | Labs 1–2 scanned → graph → reachability (same VPC, Internet, peering and TGW) with a hop-by-hop trace, compared with AWS Reachability Analyzer, shown in the UI |
+| **M2 – Working POC** | Apr 2, 2027 | Working POC demonstration; its scope is defined at the January 21 meeting (M1) |
 | **M3 – Network engine complete** | Apr 30, 2027 | Cross-region TGW, VPC endpoints, load balancers, Network Firewall and NACL return path; internet-exposure overlay |
 | **M4 – IAM, Blast Radius & orchestrator** | May 28, 2027 | IAM edges incl. Lambda roles and bucket policies, Blast Radius with attack paths, both agents with grounding check, chat UI |
 | **M5 – Evaluation & final** | Jun 20, 2027 | Evaluation on held-out labs, security review, Kubernetes deployment, documentation and final presentation |
