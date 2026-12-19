@@ -270,9 +270,9 @@ Area owners, their evaluation roles and main tasks:
 
 | Area | Member | Evaluation role |
 | --- | --- | --- |
-| **A** | Guy Khabie | Writes the held-out test environments |
+| **A** | Ori Peretz | Writes the held-out test environments |
 | **B** | Tomer Shnitzer | Ablation study (network-only / IAM-only / combined) |
-| **C** | Ori Peretz | Correctness metrics and baseline comparison |
+| **C** | Guy Khabie | Correctness metrics and baseline comparison |
 | **D** | Anat Bartfeld | AI agent accuracy and prompt-injection tests |
 | **E** | Lital Yosef | Performance and end-to-end tests; evaluation report coordination |
 

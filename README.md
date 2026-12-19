@@ -14,9 +14,9 @@ B.Sc. Computer Science final project, Cyber specialization.
 
 | Area | Member |
 | --- | --- |
-| A – Data collection & test labs | Guy Khabie |
+| A – Data collection & test labs | Ori Peretz |
 | B – Graph & IAM | Tomer Shnitzer |
-| C – Network engine | Ori Peretz |
+| C – Network engine | Guy Khabie |
 | D – Backend & AI | Anat Bartfeld |
 | E – Frontend & infrastructure | Lital Yosef |
 
